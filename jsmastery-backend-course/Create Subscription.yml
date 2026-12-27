@@ -1,0 +1,29 @@
+info:
+  name: Create Subscription
+  type: http
+
+http:
+  method: POST
+  url: http://localhost:5500/api/v1/subscriptions
+  body:
+    type: json
+    data: |-
+      {
+        "name": " JS Mastery Pro Elite Membership",
+        "price": 139.00,
+        "currency": "USD",
+        "frequency": "monthly",
+        "category": "entertainment",
+        "startDate": "2026-12-27T00:00:00.000Z",
+        "paymentMethod": "Creadit Card"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjI5Njg4NTkxNTg2NzE4MjE5YzhjNDEiLCJpYXQiOjE3OTgzNjk5MTgsImV4cCI6MTc5ODQ1NjMxOH0.v7kaa9qrah1cOIOQWYHGyyNt9IDcRE4PP6Rftf0lO0Q
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
